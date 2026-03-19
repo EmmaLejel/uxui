@@ -1,0 +1,421 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/************ footer, header og (body) ********************************************************/
+
+/***** farver, padding og margin *****/
+
+.footer {
+  margin-top: 1rem;
+  padding: 5px;
+  background-color: #ffffff;
+  color: black;
+  font-size: small;
+  padding-bottom: 5px;
+}
+
+.logo1 {
+  width: 90%;
+  padding: 30px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  box-shadow: 3px 4px 10px rgba(86, 28, 48, 0.201);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #a52a6c;
+}
+
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #000000;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+.some {
+  width: 80%;
+  padding: 0;
+  padding-top: 30px;
+}
+
+@media screen and (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+  }
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #ffffff;
+    position: absolute;
+    top: 94px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+
+  nav.active .menu a {
+    font-size: 24px;
+  }
+}
+
+.body {
+  background-color: #f5e7d5;
+}
+
+/***** billeder *****/
+.logo img {
+  width: 135px;
+  height: 70px;
+  align-items: center;
+}
+
+img {
+  padding: 10px;
+}
+.grid_1_1_1 {
+  width: 100px;
+  height: auto;
+}
+
+/************ forside ******************************/
+/***** fonts *****/
+.overskrift {
+  font-family: "Julius Sans One", sans-serif;
+  font-weight: 1000;
+  font-style: bold;
+  font-size: xx-large;
+}
+
+h1 {
+  font-family: "Julius Sans One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  font-family: "Julius Sans One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.hvordanlejerjeg {
+  font-family: "Julius Sans One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.8rem;
+}
+
+.inspiration {
+  font-size: 1.8rem;
+  color: #a52a6c;
+  padding: 10px;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.profil {
+  font-size: 1.6rem;
+  color: #a52a6c;
+  padding: 20px;
+  margin-top: 70px;
+  padding-top: 20px;
+}
+
+a {
+  font-family: "Julius Sans One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem;
+}
+.julius-sans-one-regular {
+  font-family: "Julius Sans One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.istok-web-regular {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.istok-web-bold {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/***** farver, padding og margin *****/
+
+h1 {
+  color: #a52a6c;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+h2 {
+  color: #a52a6c;
+  padding: 20px;
+}
+
+p {
+  color: #f7177c;
+  padding: 20px;
+}
+
+.grid_1_1 {
+  color: black;
+}
+
+.inspiration {
+  padding: 20px;
+  padding-bottom: 30px;
+  margin-top: 30px;
+  margin-bottom: 60px;
+  background-color: pink;
+}
+
+.hvordanlejerjeg {
+  padding: 30px;
+  margin-top: 50px;
+  background-color: #dcb07b;
+  text-align: center;
+  color: #a52a6c;
+}
+.kommentar {
+  padding: 30px;
+  margin-top: 60px;
+  padding-top: 20px;
+  background-color: #dcb07b80;
+  text-align: center;
+}
+
+.grid_profiler {
+  padding: 20px;
+  margin-top: 30px;
+  background-color: pink;
+}
+
+.overskrift {
+  color: #fad19e;
+  background-color: #f7177c3b;
+  margin: 10px;
+}
+
+/***** billeder *****/
+.grid {
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+/************ guide-side ************************************************/
+
+/***** fonts *****/
+
+/***** farver, padding og margin *****/
+ul {
+  color: #f7177c;
+  padding: 20px;
+  list-style: none;
+  font-family: "Istok Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.steps {
+  background-color: #dcb07b81;
+}
+
+/***** billeder *****/
+
+/************ inspirations-side ************************************************/
+
+/***** fonts *****/
+
+/***** farver, padding og margin *****/
+.beskrivelse {
+  color: #a52a6c;
+  margin-bottom: 0;
+  padding: 4px;
+  padding-left: 10px;
+}
+.beskrivelse1 {
+  color: #a52a6c;
+  margin-bottom: 0;
+  padding: 4px;
+  padding-left: 10px;
+  font-size: small;
+}
+
+.sider {
+  color: #a52a6c;
+  text-align: center;
+  margin: 40px;
+}
+
+.grid_1_1_1_1 {
+  text-decoration: underline;
+  font-family: "Julius Sans One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/***** billeder *****/
+
+/************ lej-side ************************************************/
+.steps {
+  line-height: 2.2;
+}
+
+.star-rating input {
+  display: none;
+}
+
+.star-rating {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+.star-rating label {
+  color: #f90c8b;
+  font-size: 30px;
+}
+
+.chat-box-footer {
+  font-family: "Julius Sans One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 20px;
+  padding: 0;
+}
+
+.info {
+  font-family: "Julius Sans One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+}
+/***** fonts *****/
+
+/***** farver, padding og margin *****/
+
+.anmeldelse {
+  padding: 20px;
+  margin-top: 50px;
+  margin-right: 20px;
+  margin: 10px;
+  background-color: #fad19e;
+}
+
+.kortguide {
+  padding: 20px;
+  margin-top: 50px;
+  background-color: #dcb07b7a;
+  line-height: 2.2;
+}
+
+.info {
+  padding: 0;
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+/***** billeder *****/
+.kalender {
+  width: 200px;
+  height: 140px;
+  margin: 10px;
+}
+
+@media screen and (max-width: 800px) {
+  .kalender {
+    width: 400px;
+    height: 200px;
+    margin: 10px;
+  }
+}
